@@ -1,0 +1,9 @@
+
+{
+  "name": "Ujjawal Kumar Thakur - Portfolio",
+  "description": "Professional portfolio of Ujjawal Kumar Thakur, Full Stack Developer and Technical Support Expert.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
