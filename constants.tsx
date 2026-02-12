@@ -25,7 +25,7 @@ export const PROJECTS: Project[] = [
     description: 'Designed and implemented a full-stack library management system with user authentication, book inventory management, and borrowing history tracking.',
     tags: ['React.js', 'Bootstrap', 'Node.js', 'MongoDB'],
     image: '/kri.png',
-    link: 'lms-2-tvgw.onrender.com'
+    link: 'https://lms-2-tvgw.onrender.com/'
   },
    {
     id: '4',
